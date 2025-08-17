@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THE HEAVEN'S KITCHEN</title>
+    <link rel="icon" type="imgae/png" href="./imagess/foodicon.png">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+      <header>
+        <h1> Delicious Bites</h1>
+        <nav>
+            <button onclick="filterMenu('all')">All</button>
+            <button onclick="filterMenu('starters')">Starters</button>
+            <button onclick="filterMenu('main')">Main Course</button>
+            <button onclick="filterMenu('desserts')">Desserts</button>
+        </nav>
+    </header>
+
+    <main id="menu-container">
+        <!-- Menu Items -->
+         <div class="menu-item desserts">
+            <img src="./imagess/chocolatecake.webp" alt="Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Rich chocolate flavor with cream</p>
+            <span class="price">₹200</span>
+        </div>
+
+        <div class="menu-item desserts">
+            <img src="./imagess/vanillaicecream.jpeg" alt="Ice Cream">
+            <h3>Vanilla Ice Cream</h3>
+            <p>Served with chocolate syrup</p>
+            <span class="price">₹100</span>
+        </div>
+         <div class="menu-item desserts">
+            <img src="./imagess/gulabjamun.webp" alt="GJ">
+            <h3>Gulab Jamun</h3>
+            <p>Khoya (milk solids), flour, sugar syrup, cardamom, rose water, ghee (Fried balls in syrup)</p>
+            <span class="price">₹80(2 pcs)</span>
+        </div>
+         <div class="menu-item desserts">
+            <img src="./imagess/jalebi.webp" alt="Jalebi">
+            <h3>Jalebi</h3>
+            <p>Flour, yogurt (for batter), sugar syrup, saffron (Fried coil soaked in syrup)</p>
+            <span class="price">₹50(2 pcs )</span>
+        </div>
+         <div class="menu-item desserts">
+            <img src="./imagess/Kaju Katli.webp" alt="KK">
+            <h3>Kaju Katli</h3>
+            <p>Cashew nuts, sugar, ghee, cardamom (Thin diamond-shaped barfi)</p>
+            <span class="price">₹120(4 pcs)</span>
+        </div>
+         <div class="menu-item desserts">
+            <img src="./imagess/Gajar ka Halwa.webp" alt="GKH">
+            <h3>Gajar ka Halwa</h3>
+            <p>Grated carrots, milk, sugar, ghee, khoya (mava), cardamom, nuts (Carrot pudding)</p>
+            <span class="price">₹90(per serving)</span>
+        </div>
+        <div class="menu-item desserts">
+            <img src="./imagess/Kulfi.webp" alt="Kulfi">
+            <h3>Kulfi</h3>
+            <p>Milk, sugar, flavoring (e.g., saffron, mango/charm cardamom), condensed texture (Frozen Indian ice cream)</p>
+            <span class="price">₹70(per stick)</span>
+        </div>
+        <div class="menu-item desserts">
+            <img src="./imagess/Khubani ka Meetha.webp" alt="KKM">
+            <h3>Khubani ka Meetha</h3>
+            <p>Dried apricots, sugar syrup, blanched almonds/apricot kernels, malai (cream) (Hyderabadi apricot dessert)</p>
+            <span class="price">₹100(per serving)</span>
+        </div>
+        <div class="menu-item desserts">
+            <img src="./imagess/Sizzling Brownie.webp" alt="SB">
+            <h3>Sizzling Brownie</h3>
+            <p>Chocolate brownie, vanilla ice cream, melted chocolate, nuts/chocolate chips — served on a hot sizzler plate (Dramatic hot dessert) </p>
+            <span class="price">₹150(approx)</span>
+        </div>
+        <div class="menu-item desserts">
+            <img src="./imagess/Malva Pudding.webp" alt="MP">
+            <h3>Malva Pudding</h3>
+            <p>Flour, sugar, milk/cream, apricot jam, vinegar—served warm with custard or ice cream (Rich sponge soaked in sauce) </p>
+            <span class="price">₹120(per serving)</span>
+        </div>
+
+        <div class="menu-item starters">
+            <img src="./imagess/TomatoSoup.jpg" alt="Soup">
+            <h3>Tomato Soup</h3>
+            <p>Fresh tomatoes, herbs & spices</p>
+            <span class="price">₹120</span>
+        </div>
+
+        <div class="menu-item starters">
+            <img src="./imagess/greeksalad.jpg" alt="Salad">
+            <h3>Greek Salad</h3>
+            <p>Feta cheese, olives & greens</p>
+            <span class="price">₹150</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/vsroll.webp" alt="vsroll">
+            <h3>Veg Spring Roll</h3>
+            <p>Cabbage, carrot, capsicum, spring onion, noodles, soy sauce, flour sheets</p>
+            <span class="price">₹100</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/paneertikka.webp" alt="PT">
+            <h3>Paneer Tikka</h3>
+            <p>Paneer cubes, yogurt, ginger-garlic paste, red chili powder, garam masala, capsicum, onion</p>
+            <span class="price">₹150</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/gobimm.webp" alt="GM">
+            <h3>Gobi Manchurian (Dry)</h3>
+            <p>Cauliflower, cornflour, maida, soy sauce, chili sauce, garlic, spring onions</p>
+            <span class="price">₹120</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/vegpakora.jpg" alt="VP">
+            <h3>Veg Pakora</h3>
+            <p>Gram flour, onion, potato, spinach, spices, oil </p>
+            <span class="price">₹80</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/chicken65.jpeg" alt="Chicken65">
+            <h3>Chicken 65</h3>
+            <p>Boneless chicken, ginger-garlic paste, red chili powder, cornflour, curry leaves, yogurt</p>
+            <span class="price">₹160</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/fishff.webp" alt="FF">
+            <h3>Fish Finger</h3>
+            <p>Fish fillets, breadcrumbs, egg, cornflour, lemon juice, spices</p>
+            <span class="price">₹180</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/Golden-Fried-Prawn.png" alt="GF">
+            <h3>Prawn Golden Fry</h3>
+            <p>Prawns, breadcrumbs, cornflour, egg, pepper, salt</p>
+            <span class="price">₹200</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/eggpakora.webp" alt="EP">
+            <h3>Egg Pakora</h3>
+            <p>Boiled eggs, gram flour, spices, oil</p>
+            <span class="price">₹90</span>
+        </div>
+        <div class="menu-item starters">
+            <img src="./imagess/masalapp.jpg" alt="MP">
+            <h3>Masala Papad</h3>
+            <p>Papad, onion, tomato, coriander, chaat masala</p>
+            <span class="price">₹50</span>
+        </div>
+
+
+        <div class="menu-item main">
+            <img src="./imagess/butter-chicken.jpg" alt="BC">
+            <h3>Butter Chicken</h3>
+            <p>Tender chicken cooked in a rich tomato-based gravy with cream, butter, and aromatic spices.</p>
+            <span class="price">₹250</span>
+        </div>
+
+        <div class="menu-item main">
+            <img src="./imagess/Paneer-Tikka-Masala.jpg" alt="PTM">
+            <h3>Paneer Tikka Masala </h3>
+            <p> Grilled paneer cubes simmered in a spicy, creamy curry with onions, tomatoes, and capsicum.</p>
+            <span class="price">₹200</span>
+        </div>
+         <div class="menu-item main">
+            <img src="./imagess/fishcurry.jpg" alt="FC">
+            <h3>Fish Curry </h3>
+            <p> Fresh fish slow-cooked in coconut milk, curry leaves, mustard seeds, and traditional spices.</p>
+            <span class="price">₹240</span>
+        </div>
+         
+        <div class="menu-item main">
+            <img src="./imagess/vfm.webp" alt="VFM">
+            <h3> Veg Full Meal</h3>
+            <p> Steamed Rice,Sambar,Rasam,Vegetable Curry,Poriyal,Curd,Papad,Pickle </p>
+            <span class="price">₹200</span>
+        </div>
+         <div class="menu-item main">
+            <img src="./imagess/nvfm.jpg" alt="NVFM">
+            <h3>Non Veg Full Meal</h3>
+            <p> Steamed Rice,Chicken Curry,Fish Fry,Mutton Gravy,Rasam,Poriyal,Curd,Papad,Pickle </p>
+            <span class="price">₹280</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/plainroti.webp" alt="PR">
+            <h3>Plain Roti</h3>
+            <p> Ingredients: Whole wheat flour, water, salt, ghee (optional) </p>
+            <span class="price">₹20</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/butterroti.avif" alt="BR">
+            <h3>Butter Roti</h3>
+            <p> Ingredients: Whole wheat flour, water, salt, butter </p>
+            <span class="price">₹40</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/Tandoori-Roti.jpg" alt="TR">
+            <h3>Tandoori Roti</h3>
+            <p> Ingredients: Whole wheat flour, water, salt,Curd </p>
+            <span class="price">₹60</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/lachhaparotta.jpeg" alt="LP">
+            <h3>lachha paratha</h3>
+            <p> Ingredients:  wheat flour,  salt, ghee </p>
+            <span class="price">₹60</span>
+        </div>
+                <div class="menu-item main">
+            <img src="./imagess/aloparotta.jpeg" alt="SP">
+            <h3>Stuffer Paratha(Aloo,Paneer,Gobi,Mixed Veg)</h3>
+            <p> Ingredients:  wheat flour,filling of choice,spices,ghee </p>
+            <span class="price">₹60</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/vegfr.webp" alt="VFR">
+            <h3>Veg Fried Rice</h3>
+            <p> Basmati rice, mixed vegetables ,soy sauce, spring onions, garlic, pepper, salt</p>
+            <span class="price">₹120</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/eggfr.jpg" alt="EFR">
+            <h3>Egg Fried Rice</h3>
+            <p> Basmati rice, scrambled eggs, spring onions, garlic, soy sauce, pepper, salt</p>
+            <span class="price">₹130</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/Chicken-Fried-Rice.webp" alt="CFR">
+            <h3>Chicken Fried Rice</h3>
+            <p> Basmati rice, chicken pieces, spring onions, garlic, soy sauce, pepper, salt </p>
+            <span class="price">₹150</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/pfr.jpeg" alt="PFR">
+            <h3>Prawn Fried Rice</h3>
+            <p>Basmati rice, prawns, spring onions, garlic, soy sauce, pepper, salt </p>
+            <span class="price">₹180</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/veg-noodles.jpg" alt="VN">
+            <h3> Veg Noodles</h3>
+            <p>Wheat noodles, mixed vegetables , soy sauce, garlic, pepper</p>
+            <span class="price">₹110</span>
+        </div>
+         <div class="menu-item main">
+            <img src="./imagess/eggnoo.jpeg" alt="EN">
+            <h3>Egg Noodles</h3>
+            <p> Wheat noodles, eggs, spring onions, garlic, soy sauce, pepper</p>
+            <span class="price">₹120</span>
+        </div>
+         <div class="menu-item main">
+            <img src="./imagess/chickennoo.jpg" alt="CN">
+            <h3>Chicken Noodles</h3>
+            <p>Wheat noodles, chicken strips, spring onions, garlic, soy sauce, pepper </p>
+            <span class="price">₹140</span>
+        </div>
+         <div class="menu-item main">
+            <img src="./imagess/vegbiryani.webp" alt="VB">
+            <h3>Veg Biryani</h3>
+            <p>Basmati rice, mixed vegetables, biryani masala, mint, coriander, fried onions, ghee</p>
+            <span class="price">₹130</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/paneerbiryani.webp" alt="PB">
+            <h3>Paneer Biryani</h3>
+            <p>Basmati rice, paneer cubes, biryani masala, mint, coriander, fried onions, ghee</p>
+            <span class="price">₹150</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/ChickenBiryani.jpg" alt="CB">
+            <h3>Chicken Biryani</h3>
+            <p>Basmati rice, chicken pieces, biryani masala, mint, coriander, fried onions, ghee</p>
+            <span class="price">₹180</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/MuttonBiryani.jpg" alt="MB">
+            <h3>Mutton Biryani</h3>
+            <p>Basmati rice, mutton pieces, biryani masala, mint, coriander, fried onions, ghee </p>
+            <span class="price">₹200</span>
+        </div>
+        <div class="menu-item main">
+            <img src="./imagess/Prawn-Biryani.webp" alt="PB">
+            <h3>Prawn Biriyani</h3>
+            <p>Basmati rice, prawns, biryani masala, mint, coriander, fried onions, ghee</p>
+            <span class="price">₹220</span>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
